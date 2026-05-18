@@ -1,0 +1,149 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:'Montserrat', sans-serif;
+    background:#fff5f5;
+    color:#333;
+}
+
+/* HEADER */
+header{
+    text-align:center;
+    padding:120px 20px;
+    background:
+    linear-gradient(rgba(255,182,193,0.6),
+    rgba(255,182,193,0.6)),
+    url('https://upload.wikimedia.org/wikipedia/commons/e/e6/Paris_Night.jpg')
+    center/cover no-repeat;
+}
+
+header h1{
+    font-size:48px;
+}
+
+header p{
+    margin-top:15px;
+}
+
+/* BUTTON */
+.btn{
+    display:inline-block;
+    margin-top:25px;
+    padding:14px 30px;
+    background:#e28aa8;
+    color:white;
+    text-decoration:none;
+    border-radius:30px;
+    font-weight:bold;
+    transition:0.3s;
+}
+
+.btn:hover{
+    transform:scale(1.08);
+    background:#e63973;
+}
+
+/* NAV */
+nav{
+    position:sticky;
+    top:0;
+    background:#f8c8dc;
+    text-align:center;
+    padding:15px;
+}
+
+nav a{
+    margin:10px;
+    text-decoration:none;
+    color:#5a3e3e;
+    font-weight:bold;
+}
+
+nav a:hover{
+    color:#ff4d88;
+}
+
+/* SECTIONS */
+section{
+    margin:20px;
+    padding:60px;
+    background:#fff0f3;
+    border-radius:15px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.1);
+}
+
+h2{
+    text-align:center;
+    margin-bottom:20px;
+    color:#b56576;
+}
+
+/* GRID WHY */
+.grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit, minmax(220px,1fr));
+    gap:15px;
+}
+
+.box{
+    background:white;
+    padding:20px;
+    border-radius:12px;
+    text-align:center;
+}
+
+/* FACTS */
+.fact{
+    background:white;
+    margin:10px 0;
+    padding:15px;
+    border-left:5px solid #ff4d88;
+    border-radius:10px;
+}
+
+/* FORM */
+.form{
+    display:flex;
+    flex-direction:column;
+    gap:15px;
+    max-width:400px;
+    margin:20px auto;
+}
+
+.form input,
+.form select{
+    padding:12px;
+    border-radius:10px;
+    border:1px solid #ddd;
+}
+
+.form button{
+    padding:12px;
+    border:none;
+    background:#e28aa8;
+    color:white;
+    border-radius:10px;
+    font-weight:bold;
+    cursor:pointer;
+}
+
+.form button:hover{
+    background:#e63973;
+}
+
+#msg{
+    text-align:center;
+    margin-top:15px;
+    font-weight:bold;
+}
+
+/* FOOTER */
+footer{
+    text-align:center;
+    background:#f8c8dc;
+    padding:15px;
+}

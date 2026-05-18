@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="uk">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Paris Dream Tour</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+
+<header>
+
+    <h1>Париж — місто мрій </h1>
+
+    <p>
+        Відчуй атмосферу міста, яке надихає весь світ.
+    </p>
+
+    <a href="#signup" class="btn">Отримати гід по Парижу</a>
+
+</header>
+
+<nav>
+
+    <a href="#about">Про Париж</a>
+    <a href="#why">Чому їхати</a>
+    <a href="#facts">Факти</a>
+    <a href="#tour">Тур</a>
+    <a href="#signup">Реєстрація</a>
+
+</nav>
+
+<section id="about">
+
+    <h2>Що таке Париж?</h2>
+
+    <p>
+        Париж — це не просто столиця Франції.
+        Це місто світла, мистецтва, романтики і смаку життя.
+    </p>
+
+</section>
+
+<section id="why">
+
+    <h2>Чому туристи обирають Париж?</h2>
+
+    <div class="grid">
+
+        <div class="box"> Історичні пам’ятки світового рівня</div>
+        <div class="box"> Французька кухня, яку знає весь світ</div>
+        <div class="box"> Лувр і мистецтво на кожному кроці</div>
+        <div class="box"> Найромантичніше місто світу</div>
+        <div class="box"> Шопінг і мода світового рівня</div>
+        <div class="box"> Неймовірні нічні прогулянки</div>
+
+    </div>
+
+</section>
+
+<section id="facts">
+
+    <h2>Цікаві факти про Париж</h2>
+
+    <div class="facts">
+
+        <div class="fact"> Ейфелева вежа змінює висоту до 15 см через температуру.</div>
+        <div class="fact"> У Парижі понад 1800 пекарень.</div>
+        <div class="fact"> Лувр має понад 35 000 експонатів.</div>
+        <div class="fact"> Париж має одну з найстаріших систем метро в Європі.</div>
+        <div class="fact"> Париж називають "Місто світла".</div>
+        <div class="fact"> У місті понад 130 мостів через Сену.</div>
+
+    </div>
+
+</section>
+
+<section id="tour">
+
+    <h2>Віртуальний тур 🗺</h2>
+
+    <iframe
+        src="https://maps.google.com/maps?q=Paris&t=&z=12&ie=UTF8&iwloc=&output=embed"
+        width="100%"
+        height="450">
+    </iframe>
+
+</section>
+
+<section id="top-places">
+
+    <h2>Найвизначніші місця Парижа 🇫🇷</h2>
+
+    <p style="text-align:center; max-width:700px; margin:0 auto 30px;">
+        Це місця, які обов’язково варто побачити хоча б раз у житті.
+        Саме вони роблять Париж одним із найкрасивіших міст світу.
+    </p>
+
+    <div class="top-grid">
+
+        <div class="top-card">
+            <h3> Ейфелева вежа</h3>
+            <p>Головний символ Франції. Найкращий час — захід сонця і нічна підсвітка.</p>
+        </div>
+
+        <div class="top-card">
+            <h3> Лувр</h3>
+            <p>Найбільший музей світу. Тут зберігається Мона Ліза та тисячі шедеврів.</p>
+        </div>
+
+        <div class="top-card">
+            <h3> Нотр-Дам</h3>
+            <p>Готичний собор із понад 800-річною історією та неймовірною архітектурою.</p>
+        </div>
+
+        <div class="top-card">
+            <h3> Монмартр</h3>
+            <p>Район художників, вузьких вуличок і найкращих панорам міста.</p>
+        </div>
+
+        <div class="top-card">
+            <h3> Сена</h3>
+            <p>Річка, яка проходить через Париж. Прогулянки на човні — must have.</p>
+        </div>
+
+        <div class="top-card">
+            <h3> Єлисейські поля</h3>
+            <p>Одна з найкрасивіших вулиць світу з магазинами та атмосферою Парижа.</p>
+        </div>
+
+    </div>
+
+</section>
+<!-- 🔥 РЕЄСТРАЦІЯ -->
+<section id="signup">
+
+    <h2>Отримай персональний гід по Парижу 🇫🇷</h2>
+
+    <p>Зареєструйся і отримай маршрут, поради та секретні місця.</p>
+
+    <form class="form">
+
+        <input type="text" placeholder="Твоє ім’я" required>
+
+        <input type="email" placeholder="Email" required>
+
+        <select>
+            <option>Що тебе цікавить?</option>
+            <option>Романтика </option>
+            <option>Музеї </option>
+            <option>Їжа </option>
+            <option>Всі варіанти </option>
+        </select>
+
+        <button type="submit">Отримати гід</button>
+
+    </form>
+
+    <p id="msg"></p>
+
+</section>
+
+<footer>
+
+    <p>© 2026 Paris Dream Tour</p>
+
+</footer>
+
+<script>
+document.querySelector(".form").addEventListener("submit", function(e){
+    e.preventDefault();
+    document.getElementById("msg").innerHTML =
+        "✨ Дякуємо! Ми надішлемо твій гід на пошту 🇫🇷";
+});
+</script>
+
+</body>
+</html>
